@@ -11,7 +11,8 @@
 const downloadLinks = {
   // 百度网盘链接已包含提取码 pwd=6666，用户点击后无需手动输入
   baidu: 'https://pan.baidu.com/s/1CYRkCQdBPXrGqsCX20TcUg?pwd=6666',
-  github: ''  // 例如 'https://github.com/yourname/everyexcel/releases'
+  // GitHub 仓库 res 目录，用户进入后可选择对应平台安装包下载
+  github: 'https://github.com/kingeigun/every-excel-homepage/tree/main/res'
 };
 
 // 多语言提示语：下载链接待配置
