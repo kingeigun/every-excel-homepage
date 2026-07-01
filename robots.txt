@@ -1,0 +1,13 @@
+# EveryExcel 官网 robots.txt
+# TODO: 请将下方 Sitemap 地址替换为你的实际域名
+
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /res/
+
+Disallow: /res/.DS_Store
+Disallow: /*.swp$
+
+Sitemap: https://yourusername.github.io/everyexcel/sitemap.xml

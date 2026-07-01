@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TODO: 请将 https://yourusername.github.io/everyexcel 替换为你的实际域名后，
+  把本文件提交到搜索引擎：
+  - 百度：搜索资源平台 -> 站点管理 -> Sitemap 提交
+  - Google：Google Search Console -> Sitemaps
+  - 必应：Bing Webmaster Tools -> Sitemaps
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yourusername.github.io/everyexcel/?lang=zh-CN"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://yourusername.github.io/everyexcel/?lang=zh-TW"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourusername.github.io/everyexcel/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yourusername.github.io/everyexcel/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yourusername.github.io/everyexcel/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourusername.github.io/everyexcel/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourusername.github.io/everyexcel/"/>
+  </url>
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/?lang=zh-CN</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/?lang=zh-TW</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/?lang=en</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/?lang=ja</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/?lang=ko</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yourusername.github.io/everyexcel/?lang=es</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
